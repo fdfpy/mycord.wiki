@@ -27,4 +27,6 @@
 
 /var/wwwに存在するindex.htmlファイルを閲覧していることになります。
 
+![1](https://user-images.githubusercontent.com/15305650/56883858-e3c38a80-6aa2-11e9-98d8-e1ff8dbec32d.JPG)
+
 
