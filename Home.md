@@ -21,11 +21,9 @@
 
 `$ sudo apt-get install php7.0`
 
-インストールが終われば、/var/wwwに移動します。
-
-`pi@raspberrypi ~ $ cd /var/www`
-
-/var/wwwに存在するindex.htmlファイルを閲覧していることになります。
+/etc/apache2/envvarsファイルをオープンし、
+export APACHE_RUNUSER=www-data → pi
+に変更してください。これを実施しないとユーザーpiで様々な操作ができません。
 
 ![1](https://user-images.githubusercontent.com/15305650/56883858-e3c38a80-6aa2-11e9-98d8-e1ff8dbec32d.JPG)
 
