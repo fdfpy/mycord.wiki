@@ -18,9 +18,11 @@
 ## 3. PHP5のインストール
 
 1行入力するだけでインストールできます。
+
 `$ sudo apt-get install php7.0`
 
 インストールが終われば、/var/wwwに移動します。
+
 `pi@raspberrypi ~ $ cd /var/www`
 
 /var/wwwに存在するindex.htmlファイルを閲覧していることになります。
