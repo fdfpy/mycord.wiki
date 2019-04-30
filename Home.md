@@ -32,5 +32,12 @@ export APACHE_RUNUSER=www-data → pi
 NOBESをインストールした場合、numpy,pandasはデフォルトでインストールされていました。
 
 
+## 4. 必要なパッケージのインストール
 
-https://karaage.hatenadiary.jp/entry/2018/10/05/073000
+    関連するパッケージをインストールします。
+
+### 4.1 sqlite3のインストール
+
+`sudo apt-get install sqlite3`
+
+
