@@ -29,10 +29,10 @@ export APACHE_RUNUSER=www-data → pi
 
 
 [numpy,pandasインストール](https://karaage.hatenadiary.jp/entry/2018/10/05/073000)とあるが、2019/4/28時点で
-`$ sudo apt-get install python3-numpy
-$ sudo apt-get install python3-imaging
-$ sudo apt-get install python3-pandas
-$ sudo apt-get install python3-matplotlib`
+`$ sudo apt-get install python3-numpy`
+`$ sudo apt-get install python3-imaging`
+`$ sudo apt-get install python3-pandas`
+`$ sudo apt-get install python3-matplotlib`
 
 
 
