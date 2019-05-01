@@ -15,7 +15,7 @@
 
 ![apache2](https://user-images.githubusercontent.com/15305650/56881608-ed95bf80-6a9b-11e9-8fc6-467af7f43fb0.JPG)
 
-## 3. PHP5のインストール
+## 3. PHP7のインストール
 
 1行入力するだけでインストールできます。
 
@@ -47,14 +47,24 @@ export APACHE_RUNUSER=www-data → pi
 Sambaをインストールします。WindowsとRapberry Piでのファイルのやり取りが便利になります。
 インストール手順は[こちら](https://www.hiramine.com/physicalcomputing/raspberrypi3/samba_installconfigconnect.html)
 
+## 5. ファイルの配置
+
+
 
 
 ## 5. 必要なパッケージのインストール
 
     関連するパッケージをインストールします。
 
-### 5.1 sqlite3のインストール
+### 5.1 ez_setup.py,sqlite3,jsmのインストール
 
+`wget https://bootstrap.pypa.io/ez_setup.py -O - | python`
 `sudo apt-get install sqlite3`
+`pip3 install jsm`
+
+jsmがインストールされたディレクトリが下記であることを確認すること。違う場所にインストールされていれば、下記ディレクトリに移動させること
+`/usr/local/lib/python3.5/dist-packages/jsm`
+
+
 
 
