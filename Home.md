@@ -28,8 +28,13 @@ export APACHE_RUNUSER=www-data → pi
 ![1](https://user-images.githubusercontent.com/15305650/56883858-e3c38a80-6aa2-11e9-98d8-e1ff8dbec32d.JPG)
 
 
-[pandasインストール](https://karaage.hatenadiary.jp/entry/2018/10/05/073000)とあるが、2019/4/28時点で
-NOBESをインストールした場合、numpy,pandasはデフォルトでインストールされていました。
+[numpy,pandasインストール](https://karaage.hatenadiary.jp/entry/2018/10/05/073000)とあるが、2019/4/28時点で
+`$ sudo apt-get install python3-numpy
+$ sudo apt-get install python3-imaging
+$ sudo apt-get install python3-pandas
+$ sudo apt-get install python3-matplotlib`
+
+
 
 
 ## 4. Sambaのインストール
