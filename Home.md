@@ -65,6 +65,6 @@ Sambaをインストールします。WindowsとRapberry Piでのファイルの
 jsmがインストールされたディレクトリが下記であることを確認すること。違う場所にインストールされていれば、下記ディレクトリに移動させること
 `/usr/local/lib/python3.5/dist-packages/jsm`
 
-
+pi@raspberrypi:/var $ sudo chmod -R 777 ./
 
 
