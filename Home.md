@@ -32,11 +32,18 @@ export APACHE_RUNUSER=www-data → pi
 NOBESをインストールした場合、numpy,pandasはデフォルトでインストールされていました。
 
 
-## 4. 必要なパッケージのインストール
+## 4. Sambaのインストール
+
+Sambaをインストールします。WindowsとRapberry Piでのファイルのやり取りが便利になります。
+インストール手順は[こちら](https://www.hiramine.com/physicalcomputing/raspberrypi3/samba_installconfigconnect.html)
+
+
+
+## 5. 必要なパッケージのインストール
 
     関連するパッケージをインストールします。
 
-### 4.1 sqlite3のインストール
+### 5.1 sqlite3のインストール
 
 `sudo apt-get install sqlite3`
 
