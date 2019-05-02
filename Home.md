@@ -39,13 +39,18 @@ export APACHE_RUNUSER=www-data → pi
 
 `$ sudo apt-get install python3-matplotlib`
 
-
+`$ sudo apt-get install python3-numpy`
 
 
 ## 4. Sambaのインストール
 
 Sambaをインストールします。WindowsとRapberry Piでのファイルのやり取りが便利になります。
-インストール手順は[こちら](https://www.hiramine.com/physicalcomputing/raspberrypi3/samba_installconfigconnect.html)
+
+`sudo apt-get install samba`
+
+smb.confファイルをオープンします。
+`sudo emacs /etc/samba/smb.conf`
+
 
 ## 5. ファイルの配置
 
