@@ -28,18 +28,9 @@ export APACHE_RUNUSER=www-data → pi
 ![1](https://user-images.githubusercontent.com/15305650/56883858-e3c38a80-6aa2-11e9-98d8-e1ff8dbec32d.JPG)
 
 
-[numpy,pandasインストール](https://karaage.hatenadiary.jp/entry/2018/10/05/073000)とあるが、2019/4/28時点で
-
-
-`$ sudo apt-get install python3-numpy`
-
-`$ sudo apt-get install python3-imaging`
+[numpy,pandasインストール](https://karaage.hatenadiary.jp/entry/2018/10/05/073000)とある。pandasをインストールする
 
 `$ sudo apt-get install python3-pandas`
-
-`$ sudo apt-get install python3-matplotlib`
-
-`$ sudo apt-get install python3-numpy`
 
 
 ## 4. Sambaのインストール
@@ -54,7 +45,8 @@ smb.confファイルをオープンします。
 
 下記をコピーします。
 
-`
+--- コピーここから ---
+
 [pi]
 path = /home/pi
 read only = No
@@ -67,13 +59,17 @@ path = /var/www
 read only = No
 guest ok = Yes
 force user = pi
-`
+
+
+--- コピーここまで ---
+
 
 サーバーを起動させます。
-`
-sudo systemctl restart smbd
-sudo systemctl restart nmbd
-`
+
+`sudo systemctl restart smbd`
+
+`sudo systemctl restart nmbd`
+
 
 
 ## 5. ファイルの配置
@@ -81,19 +77,21 @@ sudo systemctl restart nmbd
 
 
 
-## 5. 必要なパッケージのインストール
+
+## 6. 必要なパッケージのインストール
 
     関連するパッケージをインストールします。
 
-### 5.1 ez_setup.py,sqlite3,jsmのインストール
+### 5.1 sqlite3,jsmのインストール
 
-`wget https://bootstrap.pypa.io/ez_setup.py -O - | python`
 `sudo apt-get install sqlite3`
+
 `pip3 install jsm`
 
 jsmがインストールされたディレクトリが下記であることを確認すること。違う場所にインストールされていれば、下記ディレクトリに移動させること
+
 `/usr/local/lib/python3.5/dist-packages/jsm`
 
-pi@raspberrypi:/var $ sudo chmod -R 777 ./
+
 
 
