@@ -96,9 +96,10 @@ jsmがインストールされたディレクトリが下記であることを�
 
 変更したファイルをGitへpushするためには下記の2手順を実施する。
 
-(1)対象フォルダにて、Git コミット(C) ->
-
-![1](https://user-images.githubusercontent.com/15305650/57122353-d0bcfd00-6db7-11e9-9274-9e95389468cd.png)
-![2](https://user-images.githubusercontent.com/15305650/57122356-d1ee2a00-6db7-11e9-9a6f-faee7504f892.png)
+(1)対象フォルダにて、右クリック →  Git コミット(C) -> "master"
+(2)対象フォルダにて、右クリック →  TortoiseGit →　プッシュ
 
 
+## 8. 本アプリの概要
+
+本アプリの概要は[こちら](https://qiita.com/NT1123/items/3082b2d9f456b57616db)をご覧ください
