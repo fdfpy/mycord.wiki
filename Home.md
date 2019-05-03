@@ -92,8 +92,11 @@ jsmがインストールされたディレクトリが下記であることを�
 
 `/usr/local/lib/python3.5/dist-packages/jsm`
 
-## 7. Gitへの
+## 7. GitへのPUSH
 
+変更したファイルをGitへpushするためには下記の2手順を実施する。
 
+![1](https://user-images.githubusercontent.com/15305650/57122242-555b4b80-6db7-11e9-8c11-7f8f67b07538.png)
+![2](https://user-images.githubusercontent.com/15305650/57122257-6906b200-6db7-11e9-940b-5288fc396d4a.png)
 
 
