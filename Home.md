@@ -74,15 +74,15 @@ force user = pi
 
 ## 5. ファイルの配置
 
+コードは[こちら](https://github.com/fdfpy/mycord)にある。
 
-
-
+htmlフォルダは,　/var/www 直下に配置する。また、stockフォルダは、 /home/pi/Desktop 直下に配置すること
 
 ## 6. 必要なパッケージのインストール
 
     関連するパッケージをインストールします。
 
-### 5.1 sqlite3,jsmのインストール
+### 6.1 sqlite3,jsmのインストール
 
 `sudo apt-get install sqlite3`
 
@@ -91,6 +91,8 @@ force user = pi
 jsmがインストールされたディレクトリが下記であることを確認すること。違う場所にインストールされていれば、下記ディレクトリに移動させること
 
 `/usr/local/lib/python3.5/dist-packages/jsm`
+
+## 7. Gitへの
 
 
 
