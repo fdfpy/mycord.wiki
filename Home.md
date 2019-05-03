@@ -96,7 +96,9 @@ jsmがインストールされたディレクトリが下記であることを�
 
 変更したファイルをGitへpushするためには下記の2手順を実施する。
 
-![1](https://user-images.githubusercontent.com/15305650/57122242-555b4b80-6db7-11e9-8c11-7f8f67b07538.png)
-![2](https://user-images.githubusercontent.com/15305650/57122257-6906b200-6db7-11e9-940b-5288fc396d4a.png)
+(1)対象フォルダにて、Git コミット(C) ->
+
+![1](https://user-images.githubusercontent.com/15305650/57122353-d0bcfd00-6db7-11e9-9274-9e95389468cd.png)
+![2](https://user-images.githubusercontent.com/15305650/57122356-d1ee2a00-6db7-11e9-9a6f-faee7504f892.png)
 
 
