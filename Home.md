@@ -49,7 +49,31 @@ Sambaをインストールします。WindowsとRapberry Piでのファイルの
 `sudo apt-get install samba`
 
 smb.confファイルをオープンします。
+
 `sudo emacs /etc/samba/smb.conf`
+
+下記をコピーします。
+
+`
+[pi]
+path = /home/pi
+read only = No
+guest ok = Yes
+force user = pi
+
+
+[www]
+path = /var/www
+read only = No
+guest ok = Yes
+force user = pi
+`
+
+サーバーを起動させます。
+`
+sudo systemctl restart smbd
+sudo systemctl restart nmbd
+`
 
 
 ## 5. ファイルの配置
