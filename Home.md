@@ -102,7 +102,7 @@ jsmがインストールされたディレクトリが下記であることを�
 ## 8. Source Code
 
 [こちら](https://github.com/fdfpy/mycord)をクリックしてください。
-https://github.com/fdfpy/mycord
+
 
 ## 8. 本アプリの概要
 
