@@ -99,6 +99,10 @@ jsmがインストールされたディレクトリが下記であることを�
 (1)対象フォルダにて、右クリック →  Git コミット(C) -> "master"
 (2)対象フォルダにて、右クリック →  TortoiseGit →　プッシュ
 
+## 8. Source Code
+
+[こちら](https://github.com/fdfpy/mycord)をクリックしてください。
+https://github.com/fdfpy/mycord
 
 ## 8. 本アプリの概要
 
