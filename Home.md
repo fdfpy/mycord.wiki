@@ -6,7 +6,7 @@
 
 ## 2. Webサーバーをインストール
 
-ラズベリーパイ上に簡易サーバー(Apache)を立ち上げます。Apache5をインストールします。
+ラズベリーパイ上に簡易サーバー(Apache)を立ち上げます。Apache2をインストールします。
 
 `$ sudo apt-get install apache2`
 
@@ -74,9 +74,8 @@ force user = pi
 
 ## 5. ファイルの配置
 
-コードは[こちら](https://github.com/fdfpy/mycord)にある。
-
-htmlフォルダは,　/var/www 直下に配置する。また、stockフォルダは、 /home/pi/Desktop 直下に配置すること
+動作に必要なコードは[こちら](https://github.com/fdfpy/mycord)にありますので、
+htmlフォルダは,　ラズベリーパイの /var/www 直下に配置してください。また、stockフォルダは、ラズベリーパイの /home/pi/Desktop 直下に配置してください。
 
 ## 6. 必要なパッケージのインストール
 
@@ -88,22 +87,10 @@ htmlフォルダは,　/var/www 直下に配置する。また、stockフォル�
 
 `pip3 install jsm`
 
-jsmがインストールされたディレクトリが下記であることを確認すること。違う場所にインストールされていれば、下記ディレクトリに移動させること
+jsmがインストールされたディレクトリが下記であることを確認してください。違う場所にインストールされていれば、下記ディレクトリに移動させてください。
 
 `/usr/local/lib/python3.5/dist-packages/jsm`
 
-## 7. GitへのPUSH
-
-変更したファイルをGitへpushするためには下記の2手順を実施する。
-
-(1)対象フォルダにて、右クリック →  Git コミット(C) -> "master"
-(2)対象フォルダにて、右クリック →  TortoiseGit →　プッシュ
-
-## 8. Source Code
-
-[こちら](https://github.com/fdfpy/mycord)をクリックしてください。
-
-
-## 8. 本アプリの概要
+## 7. 本アプリの概要
 
 本アプリの概要は[こちら](https://qiita.com/NT1123/items/3082b2d9f456b57616db)をご覧ください
