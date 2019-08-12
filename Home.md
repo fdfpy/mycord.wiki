@@ -28,8 +28,7 @@ export APACHE_RUNUSER=www-data → pi
 ![1](https://user-images.githubusercontent.com/15305650/56883858-e3c38a80-6aa2-11e9-98d8-e1ff8dbec32d.JPG)
 
 
-[numpy,pandasのインストール](https://karaage.hatenadiary.jp/entry/2018/10/05/073000)が必要です。[numpy,pandasのインストール]の
-実施をリンク先の情報を元に実施してください。
+[numpy,pandasのインストール](https://karaage.hatenadiary.jp/entry/2018/10/05/073000)が必要です。[numpy,pandasのインストール](https://karaage.hatenadiary.jp/entry/2018/10/05/073000)をリンク先の情報を元に実施してください。
 
 `$ sudo apt-get install python3-pandas`
 
